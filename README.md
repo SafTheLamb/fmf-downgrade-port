@@ -9,5 +9,12 @@ Pairs well with [Meltdown facility](https://mods.factorio.com/mod/meltdown-facil
 ## History
 This is a standalone implementation of the downgrade port from [Inverted Quality](https://mods.factorio.com/mod/Inverted-Quality), using new 2.1 API tools for zero active runtime scripting. Thanks to [@thesixthroc](https://mods.factorio.com/user/thesixthroc) for allowing me to post this as a separate mod. All gameplay details are the same as implemented in Inverted Quality for 2.0.
 
+#### Downgrade port graphics
+
+- **Creator**: [PreLeyZero](https://mods.factorio.com/user/PreLeyZero)
+- **Source**: [Exotic Industries](https://mods.factorio.com/mod/exotic-industries)
+- **License**: [GNU GPLv3](https://opensource.org/license/gpl-3.0)
+- **Changes**: Yes, edited and recolored.
+
 My mods are made 100% by humans, with no computer generated code or graphics.
 If you have a mod idea, let me know and I can look into it.
