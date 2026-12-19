@@ -197,5 +197,5 @@ data:extend {
 }
 
 if mods["scraptk"] then
-  ScrapIndustry.categories["downgrade-porting"] = {ignore=true}
+  ScrapIndustry.categories["downgrade-porting"] = { ignore = true }
 end
